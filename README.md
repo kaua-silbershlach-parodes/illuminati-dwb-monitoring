@@ -1,6 +1,6 @@
 # Illuminati Dark Web Monitoring
 
-A desktop application base from **A Elite Estrangeira**, combining a Rust/Tauri 2 shell, the system WebView, signed GitHub auto-updates, and an optional local Elixir/OTP backend. The UI uses plain HTML, CSS, and JavaScript; no frontend bundler or npm dependency is required.
+An installable module for the **A Elite Estrangeira Institute** platform: dark web monitoring that loads inside the Institute, combining a Rust/Tauri 2 shell, the system WebView, signed GitHub auto-updates, and an optional local Elixir/OTP backend. The UI uses plain HTML, CSS, and JavaScript; no frontend bundler or npm dependency is required.
 
 ## Architecture
 
